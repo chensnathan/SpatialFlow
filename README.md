@@ -1,3 +1,5 @@
+
+
 # SpatialFlow: Bridging all Task for Panoptic Segmentation
 ![](resources/SpatialFlow.jpg)
 > [**SpatialFlow: Bridging all Task for Panoptic Segmentation**](https://arxiv.org/abs/1910.08787v3),
@@ -113,7 +115,7 @@ python tools/test.py ${CONFIG_FILE} ${CHECKPOINT_FILE} --out ${OUTPUT_FILE} --ev
     
 Example: 
 python tools/test.py configs/spatialflow/spatialflow_r50_fpn_20e_coco.py  ./work_dir/spatialflow_r50_fpn_20e_coco/latest.pth 
---out ./work_dir/spatialflow_r50_fpn_20e_coco/results.pkl --eval panootic
+--out ./work_dir/spatialflow_r50_fpn_20e_coco/results.pkl --eval panoptic
 ```
 
 ## Citation
